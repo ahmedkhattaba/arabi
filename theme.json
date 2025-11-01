@@ -1,0 +1,93 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "800px",
+      "wideSize": "1200px"
+    },
+    "color": {
+      "palette": [
+        {
+          "slug": "primary",
+          "name": "Primary",
+          "color": "#0563F5"
+        }
+      ],
+      "defaultPalette": false,
+      "defaultGradients": false
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "slug": "",
+          "name": "",
+          "fontFamily": ""
+        }
+      ],
+      "fontSizes": [
+        {
+          "slug": "xs",
+          "size": "12px"
+        },
+        {
+          "slug": "sm",
+          "size": "14px"
+        },
+        {
+          "slug": "md",
+          "size": "16px"
+        },
+        {
+          "slug": "lg",
+          "size": "20px"
+        },
+        {
+          "slug": "xl",
+          "size": "32px"
+        },
+        {
+          "slug": "xxl",
+          "size": "48px"
+        }
+      ],
+      "defaultFontSize": "16px"
+    },
+    "spacing": {
+      "spacingScale": {
+        "steps": 6
+      }
+    }
+  },
+  "styles": {
+    "typography": {
+      "fontFamily": "",
+      "lineHeight": ""
+    },
+    "color": {
+      "background": "",
+      "text": ""
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontWeight": "",
+          "lineHeight": ""
+        }
+      },
+      "button": {
+        "color": {
+          "background": "",
+          "text": ""
+        },
+        "border": {
+          "radius": ""
+        },
+        "typography": {
+          "fontWeight": ""
+        }
+      }
+    }
+  }
+}
